@@ -13,7 +13,7 @@
 
 Send them the [website](https://kortgat.github.io/Riddlebound-City/). Everybody needs the same version, you too. The zip contains
 **How to play.txt**, with the warning that Windows shows for games without a paid signature, how to join, the keys, and what to do when
-something goes wrong. The files called *Riddler-server* are only for a dedicated server.
+something goes wrong. The files called *Riddlebound-City-server* are only for a dedicated server.
 
 ## 2. Host over the internet from your own PC
 
@@ -75,13 +75,13 @@ first, then join it from the list under *Multiplayer*.
 
 **On Linux**
 
-1. Unpack `Riddler-server-0.13.3-Linux.zip`, open `start-server.sh` in a text editor, and choose a name and a password in the first lines.
+1. Unpack `Riddlebound-City-server-0.13.4-Linux.zip`, open `start-server.sh` in a text editor, and choose a name and a password in the first lines.
 2. In that folder: `./start-server.sh`
-3. It works when it says `"Riddler with friends" is open on UDP port 24710`. `Ctrl + C` stops it.
+3. It works when it says `"Riddlebound City with friends" is open on UDP port 24710`. `Ctrl + C` stops it.
 
 **On Windows**
 
-1. Unpack `Riddler-server-0.13.3-Windows.zip`, open `start-server.bat` with Notepad, and choose a name and a password in the first lines.
+1. Unpack `Riddlebound-City-server-0.13.4-Windows.zip`, open `start-server.bat` with Notepad, and choose a name and a password in the first lines.
 2. Double-click it. Allow it when Windows asks about the firewall. Close the window to stop it.
 
 **What kind of match** is decided on the command line, and can be changed in the lobby:
@@ -110,13 +110,13 @@ can. The match starts five seconds after everybody has clicked *Ready*. Afterwar
 **When the line of the server fails** and everybody is gone at once, the match waits for a good minute with its clock stopped. When everybody
 quits on purpose, the lobby opens at once.
 
-**Always on.** On a Linux machine that never sleeps, let the system start it. Put the folder in `/opt/riddler-server`, choose the password,
+**Always on.** On a Linux machine that never sleeps, let the system start it. Put the folder in `/opt/riddlebound-server`, choose the password,
 then:
 
-    sudo useradd --system --create-home riddler
-    sudo cp /opt/riddler-server/riddler-server.service /etc/systemd/system/
-    sudo systemctl enable --now riddler-server
-    journalctl -u riddler-server -f        # who joins, and how matches end
+    sudo useradd --system --create-home riddlebound
+    sudo cp /opt/riddlebound-server/riddlebound-server.service /etc/systemd/system/
+    sudo systemctl enable --now riddlebound-server
+    journalctl -u riddlebound-server -f        # who joins, and how matches end
 
 **New version:** server and players need the same one. Replace the folder, choose the password again, restart.
 

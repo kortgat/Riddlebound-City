@@ -1,4 +1,4 @@
-# Riddler: hide and seek in a very large city
+# Riddlebound City: hide and seek in a very large city
 
 A free treasure hunt for Windows and Linux, for 1 to 32 players. Solve riddles, race through the city, and find what is hidden.
 

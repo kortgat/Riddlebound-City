@@ -1,4 +1,4 @@
-RIDDLER: HIDE AND SEEK
+RIDDLEBOUND CITY
 A game by charl.
 
 Made for this game: the city, vehicles, landmarks and many other models, all riddles and the short melodies that tell you what has happened.
