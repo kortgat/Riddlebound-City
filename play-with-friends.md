@@ -11,7 +11,7 @@
 
 ## 1. Give the game to your friends
 
-Send them the [website](https://kortgat.github.io/Riddlebound-City/). Everybody needs the same version, you too. The zip contains
+Send them the [website](https://kortgat.github.io/Riddlebound-City/). Everybody needs the same version, you too. From 0.13.5 on, the menu offers a newer one by itself. The zip contains
 **How to play.txt**, with the warning that Windows shows for games without a paid signature, how to join, the keys, and what to do when
 something goes wrong. The files called *Riddlebound-City-server* are only for a dedicated server.
 
@@ -75,13 +75,13 @@ first, then join it from the list under *Multiplayer*.
 
 **On Linux**
 
-1. Unpack `Riddlebound-City-server-0.13.4-Linux.zip`, open `start-server.sh` in a text editor, and choose a name and a password in the first lines.
+1. Unpack `Riddlebound-City-server-0.13.5-Linux.zip`, open `start-server.sh` in a text editor, and choose a name and a password in the first lines.
 2. In that folder: `./start-server.sh`
 3. It works when it says `"Riddlebound City with friends" is open on UDP port 24710`. `Ctrl + C` stops it.
 
 **On Windows**
 
-1. Unpack `Riddlebound-City-server-0.13.4-Windows.zip`, open `start-server.bat` with Notepad, and choose a name and a password in the first lines.
+1. Unpack `Riddlebound-City-server-0.13.5-Windows.zip`, open `start-server.bat` with Notepad, and choose a name and a password in the first lines.
 2. Double-click it. Allow it when Windows asks about the firewall. Close the window to stop it.
 
 **What kind of match** is decided on the command line, and can be changed in the lobby:
