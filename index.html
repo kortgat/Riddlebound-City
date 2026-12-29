@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Riddler: hide and seek in a very large city</title>
+<meta name="description" content="A free treasure hunt for Windows and Linux. Solve riddles and race through a large city, alone or with up to 31 others.">
+<meta property="og:title" content="Riddler: hide and seek in a very large city">
+<meta property="og:description" content="Something is hidden in the city, and all you get is a riddle. Free for Windows and Linux.">
+<meta property="og:image" content="https://kortgat.github.io/Riddlebound-City/img/share.jpg">
+<meta name="theme-color" content="#211a45">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preload" href="overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="name" href="#start"><img src="logo.svg" alt="" width="32" height="32">Riddler</a>
+  <nav><a href="#play">How it plays</a><a href="#friends">With friends</a><a href="#download">Download</a></nav>
+</header>
+
+<main id="start">
+<section class="hero">
+  <div class="pitch">
+    <h1>Something is hidden in a very large city</h1>
+    <p>All you get is a riddle. Solve it, race there by car, bike or train, and find the next one before the others do.</p>
+    <p><a class="button" id="main-download" href="https://github.com/kortgat/Riddlebound-City/releases/download/v0.13.3/Riddler-0.13.3-Windows.zip">Download for Windows</a></p>
+    <p class="small">Free, 557 MB. <a id="other-download" href="https://github.com/kortgat/Riddlebound-City/releases/download/v0.13.3/Riddler-0.13.3-Linux.zip">Download for Linux</a> instead.</p>
+  </div>
+  <div class="hunt">
+    <div class="riddle">
+      <p id="riddle">I have one eye and only open it at night. Sailors are glad when I look their way.</p>
+      <p id="answer" class="small" aria-live="polite">Which of these nine places is it?</p>
+      <button id="next" type="button" hidden>Next riddle</button>
+    </div>
+    <div class="grid" id="grid">
+      <button type="button" data-place="the water tower in Cottage Lanes"><img src="img/area0.webp" alt="A water tower on tall legs" width="480" height="320"></button>
+      <button type="button" data-place="the observatory on Scholars' Hill"><img src="img/area1.webp" alt="An observatory with a white dome" width="480" height="320"></button>
+      <button type="button" data-place="the windmill in Heron Park"><img src="img/area2.webp" alt="A windmill" width="480" height="320"></button>
+      <button type="button" data-place="the lighthouse at Gull Wharf"><img src="img/area3.webp" alt="A red and white lighthouse" width="480" height="320"></button>
+      <button type="button" data-place="the towers around Admiral Square"><img src="img/area4.webp" alt="Office towers" width="480" height="320"></button>
+      <button type="button" data-place="the clock tower in Lantern Alleys"><img src="img/area5.webp" alt="A clock tower" width="480" height="320"></button>
+      <button type="button" data-place="the big wheel at Pier Fair"><img src="img/area6.webp" alt="A big wheel with coloured lights" width="480" height="320"></button>
+      <button type="button" data-place="the theatre on Limelight Street"><img src="img/area7.webp" alt="A red theatre" width="480" height="320"></button>
+      <button type="button" data-place="the power station in Boiler Yards"><img src="img/area8.webp" alt="A power station with four chimneys" width="480" height="320"></button>
+    </div>
+  </div>
+</section>
+
+<section id="play" class="smaller">
+  <div>
+    <h2>Every riddle makes the map nine times smaller</h2>
+    <p>You begin with the whole city, three kilometres wide. The first riddle leaves one area of it, the next a few streets, then a single block. In the end you stand in front of the right flower pot with your flashlight.</p>
+    <p>The game hides something new and makes up new riddles every time. There are eleven handwritten hunts as well.</p>
+  </div>
+  <svg viewBox="0 0 600 372" role="img" aria-label="A square of nine squares. One of them is enlarged into nine again, and once more, from 3 kilometres to 1 kilometre to 333 metres.">
+    <g id="map"></g>
+  </svg>
+</section>
+
+<section class="city">
+  <img src="img/city.webp" alt="Port Lantern at dusk: a lighthouse by the water and towers behind it" width="1280" height="720" loading="lazy">
+  <div>
+    <h2>Six cities at dusk</h2>
+    <p>A seaport, a town of red brick, a forest of towers. Each has nine areas of its own, full of people and traffic, with trains above the streets and shops you can walk into.</p>
+  </div>
+</section>
+
+<section class="ways">
+  <div class="way">
+    <img src="img/sweets.webp" alt="A giant gum machine beside a candy factory" width="856" height="518" loading="lazy">
+    <h2>Treasure hunt</h2>
+    <p>Everybody races to the same places, but gets different riddles, so following somebody does not give you the answer. Each player picks their own difficulty, and children and adults can race each other.</p>
+  </div>
+  <div class="way">
+    <img src="img/scrapyard.webp" alt="Car wrecks piled up behind the sign of a scrapyard" width="856" height="518" loading="lazy">
+    <h2>Hide and seek</h2>
+    <p>One player disappears among the passers-by and walks along with the crowd. The others get riddles about where that player was a moment ago, and have to point at the right person.</p>
+  </div>
+  <div class="way">
+    <img src="img/snow.webp" alt="A scout hut in the snow, with carved animals sitting on each other" width="636" height="382" loading="lazy">
+    <h2>Seasons</h2>
+    <p>The city follows the calendar. When it snows, everybody leaves footprints: follow a rival, or lay a false trail. There is a new hunt every day, the same for everybody.</p>
+  </div>
+</section>
+
+<section id="friends" class="friends">
+  <h2>With friends</h2>
+  <dl>
+    <dt>In the same house</dt>
+    <dd>One player hosts, and the game appears on the other PCs by itself. You need neither internet nor an account.</dd>
+    <dt>Over the internet</dt>
+    <dd>Only the host has to set something up: one port in the router. <a href="https://github.com/kortgat/Riddlebound-City/blob/main/play-with-friends.md">The guide explains it step by step.</a></dd>
+    <dt>How many</dt>
+    <dd>1 to 32 players, alone or in teams. Everybody needs a version from 0.13.0 on; the newest is best.</dd>
+  </dl>
+</section>
+
+<section id="download" class="download">
+  <h2>Download Riddler 0.13.3</h2>
+  <ul class="files">
+    <li><a class="button" href="https://github.com/kortgat/Riddlebound-City/releases/download/v0.13.3/Riddler-0.13.3-Windows.zip">Download for Windows</a><span>Windows 10 or 11, 64 bit, 557 MB</span></li>
+    <li><a class="button" href="https://github.com/kortgat/Riddlebound-City/releases/download/v0.13.3/Riddler-0.13.3-Linux.zip">Download for Linux</a><span>64 bit, 550 MB</span></li>
+  </ul>
+  <h3>Starting it the first time</h3>
+  <ol>
+    <li>Unpack the whole zip file. The game does not start from inside it.</li>
+    <li>Start <b>Riddler.exe</b>, or <b>Riddler.x86_64</b> on Linux.</li>
+    <li>Windows may say that it protected your PC, because the game has no paid signature. Choose <b>More info</b>, then <b>Run anyway</b>.</li>
+    <li>Wait a little. The first start can take a few minutes on a slow PC.</li>
+  </ol>
+  <h3>What your PC needs</h3>
+  <p>About 8 GB of memory, 2 GB of disk space and a graphics card with Vulkan, such as a GTX 1060. This is an estimate: the game is new and has been tried on few PCs.</p>
+  <p>For a server that runs without anybody playing: <a href="https://github.com/kortgat/Riddlebound-City/releases/download/v0.13.3/Riddler-server-0.13.3-Windows.zip">Windows server</a> or <a href="https://github.com/kortgat/Riddlebound-City/releases/download/v0.13.3/Riddler-server-0.13.3-Linux.zip">Linux server</a>. <a href="https://github.com/kortgat/Riddlebound-City/releases">All versions and checksums</a> are on GitHub.</p>
+</section>
+</main>
+
+<footer>
+  <p>A game by charl, made together with Claude, an AI by Anthropic. Music by Kevin MacLeod (incompetech.com), <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. <a href="https://github.com/kortgat/Riddlebound-City/blob/main/credits.txt">All credits</a></p>
+  <p>Something does not work? <a href="https://github.com/kortgat/Riddlebound-City/issues">Report a problem</a></p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+RIDDLER: HIDE AND SEEK
+A game by charl.
+
+Made for this game: the city, vehicles, landmarks and many other models, all riddles and the short melodies that tell you what has happened.
+Programming, models, riddles and those melodies were made together with Claude, an AI by Anthropic.
+
+MUSIC
+"Cool Vibes", "Clean Soul", "I Knew a Guy", "Backed Vibes (clean)" and "Hard Boiled" by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0 License
+http://creativecommons.org/licenses/by/4.0/
+Changed only in loudness and at the ends.
+
+SOUNDS
+Additional sounds: Joseph SARDIN - BigSoundBank.com
+More recordings from freesound.org by craigsmith, emainta, flood-mix, ittou, jakobhandersen, Julien_Matthey, Kinoton, kyles, monotraum, Nox_Sound, Pchelovek1205 and Rudmer_Rotteveel
+Clicks, pages and coins by Kenney (kenney.nl), instruments from VSCO 2 Community Edition by Versilian Studios
+All of them given to everybody under CC0.
+
+MATERIALS
+18 surface photographs from Poly Haven (polyhaven.com), given to everybody under CC0:
+beige_wall_002, brick_wall_006, brick_wall_10, concrete_slab_wall, marble_01, rectangular_facade_tiles, concrete_wall_008, box_profile_metal_sheet, wood_planks, clay_roof_tiles_02, grey_roof_tiles_02, bitumen, asphalt_04, granite_tile_04, concrete_pavement, cobblestone_05, weathered_planks, leafy_grass
+
+PEOPLE AND HOW THEY MOVE
+Microsoft Rocketbox Avatar Library, MIT licence (text below). Made smaller and repainted for this game.
+
+THINGS, TREES AND THE SKY
+Models and the sky photograph "Belfast Sunset (Pure Sky)" from Poly Haven (polyhaven.com), CC0:
+metal_trash_can, modular_street_seating, wine_barrel_01, wooden_crate_01, wooden_crate_02, planter_pot_clay, potted_plant_01, potted_plant_02, fire_hydrant, garden_gnome, old_tyre, vintage_suitcase, wooden_bookshelf_worn, book_encyclopedia_set_01, vintage_grandfather_clock_01, ArmChair_01, trashbag, cardboard_box_01, exterior_aircon_unit, planter_box_02, utility_box_01, utility_box_02, modular_fire_escape, outdoor_table_chair_set_01, CashRegister_01, covered_car, concrete_road_barrier, jacaranda_tree, shrub_02, security_camera_01, industrial_wall_lamp, football, plastic_crate_02
+
+LETTERS ON THE ADVERTS
+Noto Sans by the Noto Project Authors, SIL Open Font License. All brands on the adverts are made up.
+
+SOFTWARE
+Godot Engine, MIT licence (godotengine.org/license), with the libraries listed there, such as Jolt Physics, ENet, FreeType, AccessKit and mbed TLS
+.NET by Microsoft and contributors, MIT licence
+Steamworks.NET by Riley Labrecque, MIT licence
+
+Steam is a trademark of Valve Corporation.
+
+THE LICENCE OF THE MICROSOFT ROCKETBOX AVATAR LIBRARY
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+THE MIT LICENCE OF GODOT ENGINE
