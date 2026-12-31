@@ -38,7 +38,7 @@ if (/Linux/.test(navigator.userAgent) && !/Android/.test(navigator.userAgent)) {
   const main = document.getElementById("main-download"), other = document.getElementById("other-download");
   [main.href, other.href] = [other.href, main.href];
   [main.textContent, other.textContent] = [other.textContent, main.textContent];
-  main.closest("p").nextElementSibling.firstChild.textContent = "Free, 554 MB. ";
+  main.closest("p").nextElementSibling.firstChild.textContent = "Free, 555 MB. ";
 }
 
 // The map that becomes nine times smaller: each lit square is the whole next one.
