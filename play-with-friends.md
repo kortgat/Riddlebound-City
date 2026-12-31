@@ -41,7 +41,7 @@ address*, and choose your PC. Otherwise it may get another address one day, and 
 - Fedora and others with *firewalld*: `sudo firewall-cmd --add-port=24710/udp` (until the next restart)
 - Windows: allow the game when Windows asks. That happens the first time you host.
 
-**Step 5. Host.** *Multiplayer > Host game*, choose a game mode, a city, an area and, for a treasure hunt, an objective, type a **password**, then *Create game*. The
+**Step 5. Host.** *Multiplayer > Host game*, choose a game mode, a city, an area and, for a treasure hunt, an objective (none of them for a random city), type a **password**, then *Create game*. The
 corner of the lobby must show your address without another number behind it. If it ends in `:24711`, something else already uses the
 port, for example a server that is still running. Close that and create the game again.
 
@@ -75,13 +75,13 @@ first, then join it from the list under *Multiplayer*.
 
 **On Linux**
 
-1. Unpack `Riddlebound-City-server-0.13.5-Linux.zip`, open `start-server.sh` in a text editor, and choose a name and a password in the first lines.
+1. Unpack `Riddlebound-City-server-0.17.0-Linux.zip`, open `start-server.sh` in a text editor, and choose a name and a password in the first lines.
 2. In that folder: `./start-server.sh`
 3. It works when it says `"Riddlebound City with friends" is open on UDP port 24710`. `Ctrl + C` stops it.
 
 **On Windows**
 
-1. Unpack `Riddlebound-City-server-0.13.5-Windows.zip`, open `start-server.bat` with Notepad, and choose a name and a password in the first lines.
+1. Unpack `Riddlebound-City-server-0.17.0-Windows.zip`, open `start-server.bat` with Notepad, and choose a name and a password in the first lines.
 2. Double-click it. Allow it when Windows asks about the firewall. Close the window to stop it.
 
 **What kind of match** is decided on the command line, and can be changed in the lobby:
@@ -92,9 +92,12 @@ first, then join it from the list under *Multiplayer*.
 | Option | |
 |---|---|
 | `--name TEXT`, `--password TEXT` | instead of the ones in the file |
-| `--city NAME`, `--area NAME` | Riddle City and the whole city if left out. With a wrong name it lists the right ones |
+| nothing | another city for every match, with a surprise to find |
+| `--random-area` | the same, in one random area instead of the whole city |
+| `--city NAME`, `--area NAME` | always this city, or one area of it. With `--area` or `--hide` alone it is Riddle City. With a wrong name it lists the right ones |
 | `--riddles 3` to `7`, `--no-hints` | how long and how hard |
 | `--easy` | Easy instead of Normal for players who have never chosen a difficulty. Everybody can change their own in the lobby |
+| `--difficulty normal` or `easy` | the same for everybody. The first player in the lobby can still change single players. `each`, or left out: everybody chooses |
 | `--hide`, `--rounds 0` to `9` | hide and seek in one area instead of a race, and how many rounds; 0 is one for everybody, 3 if left out |
 | `--season NAME` | autumn, winter, spring or summer; the season of today if left out |
 | `--teams 1` to `5` | players in a team |
