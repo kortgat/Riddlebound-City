@@ -17,8 +17,8 @@ Clicks, pages and coins by Kenney (kenney.nl), instruments from VSCO 2 Community
 All of them given to everybody under CC0.
 
 MATERIALS
-18 surface photographs from Poly Haven (polyhaven.com), given to everybody under CC0:
-beige_wall_002, brick_wall_006, brick_wall_10, concrete_slab_wall, marble_01, rectangular_facade_tiles, concrete_wall_008, box_profile_metal_sheet, wood_planks, clay_roof_tiles_02, grey_roof_tiles_02, bitumen, asphalt_04, granite_tile_04, concrete_pavement, cobblestone_05, weathered_planks, leafy_grass
+24 surface photographs from Poly Haven (polyhaven.com), given to everybody under CC0:
+beige_wall_002, brick_wall_006, brick_wall_10, concrete_slab_wall, marble_01, rectangular_facade_tiles, concrete_wall_008, box_profile_metal_sheet, wood_planks, clay_roof_tiles_02, grey_roof_tiles_02, bitumen, asphalt_04, granite_tile_04, concrete_pavement, cobblestone_05, weathered_planks, leafy_grass, large_red_bricks, factory_brick, white_sandstone_blocks_02, white_bricks, large_sandstone_blocks_01, worn_plaster_wall
 
 PEOPLE AND HOW THEY MOVE
 Microsoft Rocketbox Avatar Library, MIT licence (text below). Made smaller and repainted for this game.

@@ -75,13 +75,13 @@ first, then join it from the list under *Multiplayer*.
 
 **On Linux**
 
-1. Unpack `Riddlebound-City-server-0.17.0-Linux.zip`, open `start-server.sh` in a text editor, and choose a name and a password in the first lines.
+1. Unpack `Riddlebound-City-server-0.19.0-Linux.zip`, open `start-server.sh` in a text editor, and choose a name and a password in the first lines.
 2. In that folder: `./start-server.sh`
 3. It works when it says `"Riddlebound City with friends" is open on UDP port 24710`. `Ctrl + C` stops it.
 
 **On Windows**
 
-1. Unpack `Riddlebound-City-server-0.17.0-Windows.zip`, open `start-server.bat` with Notepad, and choose a name and a password in the first lines.
+1. Unpack `Riddlebound-City-server-0.19.0-Windows.zip`, open `start-server.bat` with Notepad, and choose a name and a password in the first lines.
 2. Double-click it. Allow it when Windows asks about the firewall. Close the window to stop it.
 
 **What kind of match** is decided on the command line, and can be changed in the lobby:

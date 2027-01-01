@@ -75,8 +75,8 @@ footer { background: var(--deep); padding: 2rem var(--edge) 3rem; font-size: 1re
 @media (max-width: 860px) {
   .hero, .smaller, .friends { grid-template-columns: minmax(0, 1fr); }
   .ways { grid-template-columns: minmax(0, 1fr); gap: 3rem; }
-  .city img { height: 34rem; object-position: 52% 50%; }
-  .city::after { background: linear-gradient(0deg, rgb(23 18 47 / 0.92), rgb(23 18 47 / 0.5) 45%, transparent 75%); }
+  .city img { height: 38rem; object-position: 52% 50%; }
+  .city::after { background: linear-gradient(0deg, rgb(23 18 47 / 0.92), rgb(23 18 47 / 0.72) 70%, transparent 95%); }
 }
 @media (max-width: 520px) {
   .friends dl { grid-template-columns: 1fr; gap: 0.25rem; }
